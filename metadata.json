@@ -1,0 +1,6 @@
+{
+  "name": "Mithila Idol",
+  "description": "Mithila Idol is a regional digital singing talent platform created to discover, encourage, promote and provide professional opportunities to talented singers from Mithila and beyond.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

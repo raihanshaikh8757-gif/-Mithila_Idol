@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #800020;
+  --color-primary-dark: #4a0012;
+  --color-secondary: #050505;
+  --color-accent: #E91E63;
+  --color-accent-gold: #D4AF37;
+  --color-bg-dark: #080808;
+  --color-bg-charcoal: #121212;
+  
+  --font-heading: 'Playfair Display', serif;
+  --font-sans: 'Inter', sans-serif;
+  --font-hindi: 'Yantramanav', sans-serif;
+
+  --animate-slide: slide 30s linear infinite;
+  
+  @keyframes slide {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+body {
+  background-color: var(--color-bg-dark);
+  color: #f3f4f6;
+  font-family: var(--font-sans);
+}

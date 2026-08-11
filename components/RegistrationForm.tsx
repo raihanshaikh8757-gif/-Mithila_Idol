@@ -74,8 +74,8 @@ export function RegistrationForm() {
 
   return (
     <div className="bg-bg-charcoal border border-white/10 rounded-2xl shadow-2xl overflow-hidden">
-      <div className="p-6 sm:p-10">
-        <form onSubmit={handleSubmit} className="space-y-12">
+      <div className="p-4 sm:p-6 md:p-10">
+        <form onSubmit={handleSubmit} className="space-y-8 sm:space-y-12">
           {/* Personal Details */}
           <section className="space-y-6">
             <div className="border-b border-white/10 pb-3">

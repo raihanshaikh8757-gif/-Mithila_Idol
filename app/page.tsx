@@ -3,7 +3,6 @@ import { Hero } from '@/components/Hero';
 import { About } from '@/components/About';
 import { Journey } from '@/components/Journey';
 import { Features } from '@/components/Features';
-import { Marquee } from '@/components/Marquee';
 import { Artists } from '@/components/Artists';
 import { Events } from '@/components/Events';
 import { TalentShow } from '@/components/TalentShow';
@@ -22,7 +21,6 @@ export default function Home() {
       <About />
       <Journey />
       <Features />
-      <Marquee />
       <Artists />
       <Events />
       <TalentShow />

@@ -8,12 +8,16 @@
   --color-accent-gold: #D4AF37;
   --color-bg-dark: #080808;
   --color-bg-charcoal: #121212;
+  --color-mehendi: #c45c26;
   
   --font-heading: 'Playfair Display', serif;
-  --font-sans: 'Inter', sans-serif;
+  --font-sans: 'Outfit', sans-serif;
   --font-hindi: 'Yantramanav', sans-serif;
 
   --animate-slide: slide 30s linear infinite;
+  --animate-review-up: review-up 30s linear infinite;
+  --animate-review-down: review-down 30s linear infinite;
+  --animate-diya-glow: diya-glow 2.8s ease-in-out infinite;
   
   @keyframes slide {
     from {
@@ -23,10 +27,78 @@
       transform: translateX(-50%);
     }
   }
+
+  @keyframes review-up {
+    from {
+      transform: translateY(0);
+    }
+    to {
+      transform: translateY(-50%);
+    }
+  }
+
+  @keyframes review-down {
+    from {
+      transform: translateY(-50%);
+    }
+    to {
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes diya-glow {
+    0%,
+    100% {
+      opacity: 0.55;
+      filter: drop-shadow(0 0 4px rgba(212, 175, 55, 0.35));
+    }
+    50% {
+      opacity: 1;
+      filter: drop-shadow(0 0 10px rgba(212, 175, 55, 0.75));
+    }
+  }
 }
 
 body {
   background-color: var(--color-bg-dark);
   color: #f3f4f6;
   font-family: var(--font-sans);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(128, 0, 32, 0.22), transparent 55%),
+    radial-gradient(ellipse 60% 40% at 100% 30%, rgba(212, 175, 55, 0.05), transparent 50%),
+    radial-gradient(ellipse 50% 40% at 0% 70%, rgba(233, 30, 99, 0.06), transparent 45%);
+  background-attachment: fixed;
+}
+
+/* Subtle Madhubani-inspired dotted band */
+.mithila-band {
+  background-image: repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 10px,
+      rgba(212, 175, 55, 0.15) 10px,
+      rgba(212, 175, 55, 0.15) 12px
+    ),
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(128, 0, 32, 0.55) 15%,
+      rgba(212, 175, 55, 0.35) 50%,
+      rgba(128, 0, 32, 0.55) 85%,
+      transparent
+    );
+}
+
+.cultural-frame {
+  box-shadow:
+    0 0 0 1px rgba(212, 175, 55, 0.35),
+    0 0 0 4px rgba(128, 0, 32, 0.45),
+    0 0 0 5px rgba(212, 175, 55, 0.2);
+}
+
+.section-ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.85rem;
 }

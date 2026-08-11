@@ -27,22 +27,23 @@ export function About() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: '-100px' }}
             transition={{ duration: 0.8 }}
-            className="relative"
+            className="relative mb-10 lg:mb-0"
           >
-            <div className="aspect-[3/4] relative rounded-2xl overflow-hidden shadow-2xl">
+            <div className="aspect-[4/5] sm:aspect-[3/4] relative rounded-2xl overflow-hidden shadow-2xl cultural-frame">
               <div className="absolute inset-0 bg-gradient-to-tr from-primary/40 to-transparent z-10" />
               <Image
                 src="/images/about-singer.jpg"
                 alt="Singer performing on stage"
                 fill
                 className="object-cover"
+                sizes="(max-width: 1024px) 100vw, 50vw"
               />
             </div>
             
             {/* Floating accent badge */}
-            <div className="absolute -bottom-6 -right-6 bg-bg-dark border border-white/10 p-6 rounded-2xl shadow-xl backdrop-blur-md">
-              <div className="text-4xl font-heading font-bold text-accent mb-1">01</div>
-              <div className="text-sm font-medium text-gray-300 uppercase tracking-widest">Digital<br/>Season</div>
+            <div className="absolute -bottom-4 right-3 sm:-bottom-6 sm:-right-6 bg-bg-dark border border-accent-gold/30 p-4 sm:p-6 rounded-xl sm:rounded-2xl shadow-xl backdrop-blur-md">
+              <div className="text-3xl sm:text-4xl font-heading font-bold text-accent-gold mb-1">01</div>
+              <div className="text-xs sm:text-sm font-medium text-gray-300 uppercase tracking-widest">Digital<br/>Season</div>
             </div>
           </motion.div>
 
@@ -54,8 +55,9 @@ export function About() {
             transition={{ duration: 0.8 }}
           >
             <div className="mb-4 inline-flex items-center gap-2">
-              <span className="w-8 h-[1px] bg-accent" />
-              <span className="text-accent text-sm font-bold uppercase tracking-widest">About Us</span>
+              <span className="w-8 h-[1px] bg-accent-gold" />
+              <span className="text-accent-gold text-sm font-bold uppercase tracking-widest">About Us</span>
+              <span className="text-accent-gold/60 text-xs">✦</span>
             </div>
             
             <h2 className="font-hindi text-4xl sm:text-5xl font-bold text-white mb-6 leading-tight">

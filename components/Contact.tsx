@@ -93,15 +93,15 @@ export function Contact() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.5 }}
-              className="mt-12 flex flex-wrap gap-4"
+              className="mt-12 flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4"
             >
-              <a href="tel:+917481020777" className="px-6 py-3 rounded-full bg-white/5 border border-white/10 text-white font-medium hover:bg-white/10 transition-colors flex items-center gap-2">
+              <a href="tel:+917481020777" className="px-6 py-3 rounded-full bg-white/5 border border-white/10 text-white font-medium hover:bg-white/10 transition-colors flex items-center justify-center gap-2 w-full sm:w-auto">
                 <Phone className="w-4 h-4" /> Call Now
               </a>
-              <a href="https://wa.me/917481020777" target="_blank" rel="noreferrer" className="px-6 py-3 rounded-full bg-[#25D366]/10 border border-[#25D366]/20 text-[#25D366] font-medium hover:bg-[#25D366]/20 transition-colors flex items-center gap-2">
+              <a href="https://wa.me/917481020777" target="_blank" rel="noreferrer" className="px-6 py-3 rounded-full bg-[#25D366]/10 border border-[#25D366]/20 text-[#25D366] font-medium hover:bg-[#25D366]/20 transition-colors flex items-center justify-center gap-2 w-full sm:w-auto">
                 <MessageSquare className="w-4 h-4" /> WhatsApp
               </a>
-              <a href="mailto:mithilaidol@gmail.com" className="px-6 py-3 rounded-full bg-white/5 border border-white/10 text-white font-medium hover:bg-white/10 transition-colors flex items-center gap-2">
+              <a href="mailto:mithilaidol@gmail.com" className="px-6 py-3 rounded-full bg-white/5 border border-white/10 text-white font-medium hover:bg-white/10 transition-colors flex items-center justify-center gap-2 w-full sm:w-auto">
                 <Mail className="w-4 h-4" /> Email Us
               </a>
             </motion.div>
@@ -112,7 +112,7 @@ export function Contact() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
-            className="w-full h-[400px] sm:h-[500px] bg-bg-charcoal rounded-2xl border border-white/5 overflow-hidden relative"
+            className="w-full h-[280px] sm:h-[400px] md:h-[500px] bg-bg-charcoal rounded-2xl border border-white/5 overflow-hidden relative"
           >
             <iframe
               title="Mithila Idol Office Location - Jhanjharpur"

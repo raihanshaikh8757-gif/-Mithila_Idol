@@ -45,8 +45,9 @@ const socialLinks = [
 
 export function Footer() {
   return (
-    <footer className="bg-secondary pt-20 pb-10 border-t border-white/5 relative overflow-hidden">
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-1/2 h-[1px] bg-gradient-to-r from-transparent via-accent to-transparent opacity-50" />
+    <footer className="bg-secondary pt-20 pb-10 border-t border-accent-gold/10 relative overflow-hidden">
+      <div className="absolute top-0 left-0 w-full h-[3px] mithila-band opacity-60" aria-hidden />
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-1/2 h-[1px] bg-gradient-to-r from-transparent via-accent-gold to-transparent opacity-50" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">

@@ -11,7 +11,7 @@ export function Events() {
     <section id="events" className="py-24 bg-bg-charcoal relative">
       <div className="absolute inset-0 bg-gradient-to-b from-transparent to-bg-dark/50" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="flex flex-col md:flex-row items-center justify-between mb-12">
+        <div className="flex flex-col md:flex-row items-start md:items-center justify-between mb-10 sm:mb-12 gap-4">
           <div>
             <motion.h2
               initial={{ opacity: 0, x: -20 }}
@@ -26,7 +26,7 @@ export function Events() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.1 }}
-              className="font-hindi text-xl text-accent"
+              className="font-hindi text-lg sm:text-xl text-accent"
             >
               आने वाले कार्यक्रम
             </motion.p>
@@ -39,7 +39,7 @@ export function Events() {
           >
             <Link
               href="/events"
-              className="mt-6 md:mt-0 inline-block px-6 py-2 rounded-full border border-white/20 text-white font-medium hover:bg-white/10 transition-colors"
+              className="inline-block px-6 py-2.5 rounded-full border border-white/20 text-white font-medium hover:bg-white/10 transition-colors w-full sm:w-auto text-center"
             >
               View All Events
             </Link>

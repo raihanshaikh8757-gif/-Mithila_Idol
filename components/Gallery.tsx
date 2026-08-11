@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import Image from 'next/image';
 import { X, ZoomIn } from 'lucide-react';
+import { CulturalDivider } from '@/components/CulturalMotif';
 
 const galleryImages = [
   { src: '/images/gallery/gal1.jpg', span: 'col-span-1 row-span-1', alt: 'Singer performing with mic' },
@@ -22,6 +23,7 @@ export function Gallery() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         <div className="text-center mb-16">
+          <CulturalDivider className="mb-6" />
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -35,7 +37,7 @@ export function Gallery() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.1 }}
-            className="font-hindi text-xl text-accent"
+            className="font-hindi text-xl text-accent-gold"
           >
             यादों के झरोखे से
           </motion.p>
